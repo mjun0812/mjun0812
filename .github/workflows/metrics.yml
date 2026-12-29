@@ -49,27 +49,6 @@ jobs:
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
 
-      - name: metrics_topics
-        uses: mjun0812/github-metrics@v6
-        continue-on-error: true
-        with:
-          filename: metrics_topics.svg
-          token: ${{ secrets.MY_GITHUB_TOKEN }}
-          template: classic
-          plugin_topics: yes
-          plugin_topics_limit: 15
-
-      - name: metrics_topics_icons
-        uses: mjun0812/github-metrics@v6
-        continue-on-error: true
-        with:
-          filename: metrics_topics_icons.svg
-          token: ${{ secrets.MY_GITHUB_TOKEN }}
-          template: classic
-          plugin_topics: yes
-          plugin_topics_limit: 15
-          plugin_topics_mode: icons
-
       - name: metrics_calendar
         uses: mjun0812/github-metrics@v6
         continue-on-error: true
@@ -80,13 +59,20 @@ jobs:
           plugin_calendar: yes
           plugin_calendar_limit: 3
 
-      - name: metrics_sponsors
+      - name: metrics_releases
         uses: mjun0812/github-metrics@v6
         continue-on-error: true
         with:
-          filename: metrics_sponsors.svg
+          filename: metrics_releases.svg
           token: ${{ secrets.MY_GITHUB_TOKEN }}
           template: classic
-          plugin_sponsors: yes
-          plugin_sponsors_sections: goal, about, list
-          plugin_sponsors_past: yes
+          plugin_releases: yes
+
+      - name: metrics_notable
+        uses: mjun0812/github-metrics@v6
+        continue-on-error: true
+        with:
+          filename: metrics_notable.svg
+          token: ${{ secrets.MY_GITHUB_TOKEN }}
+          template: classic
+          plugin_notable: yes
