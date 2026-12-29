@@ -14,7 +14,8 @@ Junya Morioka
   <img src="https://github.com/mjun0812/mjun0812/raw/refs/heads/main/metrics_isocalendar.svg" alt="iso-calendar" width="48%">
   <img src="https://github.com/mjun0812/mjun0812/raw/refs/heads/main/metrics_calendar.svg" alt="calendar" width="48%">
 </p>
-<p align="center">
-  <img src="https://github.com/mjun0812/mjun0812/raw/refs/heads/main/metrics_releases.svg" alt="releases" width="48%" align="top">
-  <img src="https://github.com/mjun0812/mjun0812/raw/refs/heads/main/metrics_notable.svg" alt="notable" width="48%" align="top">
+<p>
+  <img src="https://github.com/mjun0812/mjun0812/raw/refs/heads/main/metrics_releases.svg" alt="releases" width="48%" align="left">
+  <img src="https://github.com/mjun0812/mjun0812/raw/refs/heads/main/metrics_notable.svg" alt="notable" width="48%" align="right">
+  <img src="https://github.com/mjun0812/mjun0812/raw/refs/heads/main/metrics_traffic.svg" alt="traffic" width="48%" align="right">
 </p>
